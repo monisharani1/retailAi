@@ -1,0 +1,7 @@
+{
+  "name": "Retail Intelligence AI",
+  "description": "A production-grade retail decision platform for inventory optimization, AI-driven sales strategies, and B2B community collaboration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
